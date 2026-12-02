@@ -8315,6 +8315,10 @@
     "total_score": 3,
     "emoji": "🟢",
     "direction": "עלייה מתונה",
-    "confidence": "בינונית"
+    "confidence": "בינונית",
+    "actual_close": 16.125,
+    "actual_change_pct": 2.186313516266765,
+    "verdict": "צדקנו!",
+    "close_check_time": "2026-12-02T16:14:55.657906"
   }
 ]
