@@ -8692,6 +8692,10 @@
     "total_score": -1,
     "emoji": "⚪",
     "direction": "ניטרלי - להמנע",
-    "confidence": "נמוכה"
+    "confidence": "נמוכה",
+    "actual_close": 12.0600004196167,
+    "actual_change_pct": -12.227069719701648,
+    "verdict": "ניטרלי",
+    "close_check_time": "2026-12-12T10:35:49.189349"
   }
 ]
