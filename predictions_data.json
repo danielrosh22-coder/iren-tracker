@@ -8697,5 +8697,56 @@
     "actual_change_pct": -12.227069719701648,
     "verdict": "ניטרלי",
     "close_check_time": "2026-12-12T10:35:49.189349"
+  },
+  {
+    "timestamp": "2026-12-15T10:23:50.561354",
+    "date": "2026-12-15",
+    "iren_price": 11.539999961853027,
+    "factors": [
+      {
+        "name": "1. כיוון BTC",
+        "score": -1,
+        "detail": "BTC שינוי: -1.19%"
+      },
+      {
+        "name": "2. מומנטום אתמול",
+        "score": 1,
+        "detail": "מומנטום אתמול: -4.31%"
+      },
+      {
+        "name": "3. RSI",
+        "score": 1,
+        "detail": "RSI: 37.1"
+      },
+      {
+        "name": "4. ממוצעים נעים",
+        "score": -2,
+        "detail": "מחיר 11.54 | MA20 14.18 | MA50 22.09"
+      },
+      {
+        "name": "5. חדשות/סנטימנט",
+        "score": -2,
+        "detail": "חדשות: 0+ / 4- (net -4)"
+      },
+      {
+        "name": "6. ביצועי Peers",
+        "score": -2,
+        "detail": "ממוצע 5 peers: -3.51%"
+      },
+      {
+        "name": "7. Analyst Actions",
+        "score": 2,
+        "detail": "אנליסטים: 18 Buy / 0 Sell (שינוי: +2)"
+      },
+      {
+        "name": "8. קרבת דוח",
+        "score": 0,
+        "detail": "דוח בעוד 50 ימים (2027-02-04)"
+      }
+    ],
+    "total_score": -3,
+    "emoji": "🔴",
+    "direction": "ירידה מתונה",
+    "confidence": "בינונית"
   }
 ]
