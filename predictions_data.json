@@ -8908,6 +8908,10 @@
     "total_score": 5,
     "emoji": "🟢",
     "direction": "עלייה מתונה",
-    "confidence": "בינונית"
+    "confidence": "בינונית",
+    "actual_close": 13.1899995803833,
+    "actual_change_pct": 7.323023769925023,
+    "verdict": "צדקנו!",
+    "close_check_time": "2026-12-17T23:40:52.991625"
   }
 ]
